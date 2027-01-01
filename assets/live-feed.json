@@ -1,21 +1,511 @@
 {
- "updated": "2027-01-01T01:24:07Z",
+ "updated": "2027-01-01T06:05:23Z",
  "sources": [
   "Slickdeals",
   "DealNews"
  ],
  "items": [
   {
-   "title": "lululemon Dual Pouch Wristlet (Black/Silver) $24 + Free S&H",
-   "url": "https://slickdeals.net/f/20607834-lululemon-dual-pouch-wristlet-black-silver-24-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "title": "100W Baseus 20000mAh Power Bank w/ 2x Built-In USB-C Cables $33.30 + Free S&H",
+   "url": "https://slickdeals.net/f/20614020-prime-100w-baseus-20000mah-laptop-power-bank-w-built-in-dual-usb-c-cables-starlight-off-white-33-29-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
    "source": "Slickdeals",
-   "price": 24.0,
+   "price": 33.3,
    "category": "",
-   "published": "2027-01-01T01:22:57Z",
+   "published": "2027-01-01T06:04:07Z",
    "offers": [
     {
      "source": "Slickdeals",
-     "url": "https://slickdeals.net/f/20607834-lululemon-dual-pouch-wristlet-black-silver-24-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+     "url": "https://slickdeals.net/f/20614020-prime-100w-baseus-20000mah-laptop-power-bank-w-built-in-dual-usb-c-cables-starlight-off-white-33-29-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    }
+   ]
+  },
+  {
+   "title": "Miraculous: Paris Under Siege (Nintendo Switch) $15",
+   "url": "https://slickdeals.net/f/20610090-miraculous-paris-under-siege-nintendo-switch-15-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "source": "Slickdeals",
+   "price": 15.0,
+   "category": "",
+   "published": "2027-01-01T05:55:38Z",
+   "offers": [
+    {
+     "source": "Slickdeals",
+     "url": "https://slickdeals.net/f/20610090-miraculous-paris-under-siege-nintendo-switch-15-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    }
+   ]
+  },
+  {
+   "title": "The North Face Men's TKA Glacier 100 Full-Zip Fleece Jacket (Various Colors) $52.50 + Free S&H",
+   "url": "https://slickdeals.net/f/20610132-the-north-face-men-s-tka-glacier-100-full-zip-fleece-jacket-various-colors-52-50-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "source": "Slickdeals",
+   "price": 52.5,
+   "category": "",
+   "published": "2027-01-01T05:37:41Z",
+   "offers": [
+    {
+     "source": "Slickdeals",
+     "url": "https://slickdeals.net/f/20610132-the-north-face-men-s-tka-glacier-100-full-zip-fleece-jacket-various-colors-52-50-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    }
+   ]
+  },
+  {
+   "title": "Dunkin' Rewards Offer: Dunkin' Donuts Hot or Iced Coffee Drink (Any Size) Free to Claim (While Offer Last)",
+   "url": "https://slickdeals.net/f/20614536-dunkin-rewards-offer-dunkin-donuts-hot-or-iced-coffee-drink-any-size-free-to-claim-while-offer-last?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "source": "Slickdeals",
+   "price": null,
+   "category": "",
+   "published": "2027-01-01T05:15:51Z",
+   "offers": [
+    {
+     "source": "Slickdeals",
+     "url": "https://slickdeals.net/f/20614536-dunkin-rewards-offer-dunkin-donuts-hot-or-iced-coffee-drink-any-size-free-to-claim-while-offer-last?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    }
+   ]
+  },
+  {
+   "title": "Milwaukee M18 FUEL 18V Brushless 1/4\" Hex Impact Driver w/ 5Ah Battery & Charger $189 + Free S&H on $199+",
+   "url": "https://slickdeals.net/f/20611059-milwaukee-m18-fuel-18v-lithium-ion-brushless-cordless-1-4-in-hex-impact-driver-kit-w-5-0ah-battery-charger-packout-tool-box-199?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "source": "Slickdeals",
+   "price": 189.0,
+   "category": "",
+   "published": "2027-01-01T05:12:12Z",
+   "offers": [
+    {
+     "source": "Slickdeals",
+     "url": "https://slickdeals.net/f/20611059-milwaukee-m18-fuel-18v-lithium-ion-brushless-cordless-1-4-in-hex-impact-driver-kit-w-5-0ah-battery-charger-packout-tool-box-199?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    }
+   ]
+  },
+  {
+   "title": "Select Accts: 6-Pk 7.5-Oz Softsoap Liquid Hand Soap (Fresh Breeze) $4.85 w/ S&S",
+   "url": "https://slickdeals.net/f/20613483-6-pack-7-5-oz-softsoap-fresh-breeze-liquid-hand-soap-4-84-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "source": "Slickdeals",
+   "price": 4.85,
+   "category": "",
+   "published": "2027-01-01T05:06:52Z",
+   "offers": [
+    {
+     "source": "Slickdeals",
+     "url": "https://slickdeals.net/f/20613483-6-pack-7-5-oz-softsoap-fresh-breeze-liquid-hand-soap-4-84-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    }
+   ]
+  },
+  {
+   "title": "20\" Spacewalk 1500W 48V 13Ah 28mph 60Mi Fat Tire Electric Bike w/ Removable Battery $255 + Free S&H",
+   "url": "https://slickdeals.net/f/20495742-20-spacewalk-1500w-48v-13ah-28mph-60mi-fat-tire-electric-bike-w-removable-battery-254-78-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "source": "Slickdeals",
+   "price": 255.0,
+   "category": "",
+   "published": "2027-01-01T05:05:00Z",
+   "offers": [
+    {
+     "source": "Slickdeals",
+     "url": "https://slickdeals.net/f/20495742-20-spacewalk-1500w-48v-13ah-28mph-60mi-fat-tire-electric-bike-w-removable-battery-254-78-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    }
+   ]
+  },
+  {
+   "title": "lululemon Keychain (Define Jacket or Mini Belt Bag) $9 + Free S&H",
+   "url": "https://slickdeals.net/f/20579745-lululemon-define-jacket-keychain-green-or-coconut-9-more-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "source": "Slickdeals",
+   "price": 9.0,
+   "category": "",
+   "published": "2027-01-01T04:37:01Z",
+   "offers": [
+    {
+     "source": "Slickdeals",
+     "url": "https://slickdeals.net/f/20579745-lululemon-define-jacket-keychain-green-or-coconut-9-more-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    }
+   ]
+  },
+  {
+   "title": "Nike Women's Air Max 95 \"Big Bubble\" Shoes (Pink/Off Noir/Pearl/Silver) $73 + Free S&H",
+   "url": "https://slickdeals.net/f/20594049-nike-women-s-air-max-95-big-bubble-shoes-pink-glow-off-noir-pearl-pink-metallic-silver-72-97-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "source": "Slickdeals",
+   "price": 73.0,
+   "category": "",
+   "published": "2027-01-01T04:35:30Z",
+   "offers": [
+    {
+     "source": "Slickdeals",
+     "url": "https://slickdeals.net/f/20594049-nike-women-s-air-max-95-big-bubble-shoes-pink-glow-off-noir-pearl-pink-metallic-silver-72-97-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    }
+   ]
+  },
+  {
+   "title": "Nike Women's Sportswear Phoenix Fleece Mid-Rise 4\" Shorts (Magenta) $11.40 + Free S&H on $49+",
+   "url": "https://slickdeals.net/f/20611908-nike-women-s-sportswear-phoenix-fleece-mid-rise-4-shorts-magenta-11-38-free-shipping-on-49?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "source": "Slickdeals",
+   "price": 11.4,
+   "category": "",
+   "published": "2027-01-01T04:22:42Z",
+   "offers": [
+    {
+     "source": "Slickdeals",
+     "url": "https://slickdeals.net/f/20611908-nike-women-s-sportswear-phoenix-fleece-mid-rise-4-shorts-magenta-11-38-free-shipping-on-49?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    }
+   ]
+  },
+  {
+   "title": "1L lululemon City Essentials Metallic Ripstop Mini Shoulder Bag (Black/Silver) $34 + Free S&H",
+   "url": "https://slickdeals.net/f/20599524-1l-lululemon-city-essentials-metallic-ripstop-mini-shoulder-bag-black-silver-34-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "source": "Slickdeals",
+   "price": 34.0,
+   "category": "",
+   "published": "2027-01-01T04:10:04Z",
+   "offers": [
+    {
+     "source": "Slickdeals",
+     "url": "https://slickdeals.net/f/20599524-1l-lululemon-city-essentials-metallic-ripstop-mini-shoulder-bag-black-silver-34-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    }
+   ]
+  },
+  {
+   "title": "Ozark Trail Folding Hard-Arm Camping Chair w/ Carry Bag & Cup Holder (Dark Blue) $10",
+   "url": "https://slickdeals.net/f/20586195-ozark-trail-hard-arm-folding-camping-chair-w-cup-holder-carry-bag-dark-blue-9-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "source": "Slickdeals",
+   "price": 10.0,
+   "category": "",
+   "published": "2027-01-01T04:06:59Z",
+   "offers": [
+    {
+     "source": "Slickdeals",
+     "url": "https://slickdeals.net/f/20586195-ozark-trail-hard-arm-folding-camping-chair-w-cup-holder-carry-bag-dark-blue-9-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    }
+   ]
+  },
+  {
+   "title": "Nike Men's Ava Edge Shoes (College Grey/Dark Smoke Grey/Total Orange/Black) $63.95 + Free S&H",
+   "url": "https://slickdeals.net/f/20593977-nike-men-s-ava-edge-shoes-college-grey-dark-smoke-grey-total-orange-black-63-97-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "source": "Slickdeals",
+   "price": 63.95,
+   "category": "",
+   "published": "2027-01-01T04:01:45Z",
+   "offers": [
+    {
+     "source": "Slickdeals",
+     "url": "https://slickdeals.net/f/20593977-nike-men-s-ava-edge-shoes-college-grey-dark-smoke-grey-total-orange-black-63-97-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    }
+   ]
+  },
+  {
+   "title": "CRAFTSMAN V20 2.0Ah + 4.0Ah Battery Kit + Free Bare Tool $99 + Free S&H",
+   "url": "https://slickdeals.net/f/20593257-craftsman-v20-2-pack-lithium-ion-battery-charger-4ah-2ah-free-select-tool-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "source": "Slickdeals",
+   "price": 99.0,
+   "category": "",
+   "published": "2027-01-01T03:59:17Z",
+   "offers": [
+    {
+     "source": "Slickdeals",
+     "url": "https://slickdeals.net/f/20593257-craftsman-v20-2-pack-lithium-ion-battery-charger-4ah-2ah-free-select-tool-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    }
+   ]
+  },
+  {
+   "title": "lululemon 1L Everywhere Belt Bag (Clear/Black) $19 + Free S&H",
+   "url": "https://slickdeals.net/f/20598834-lululemon-1l-everywhere-belt-bag-clear-black-19-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "source": "Slickdeals",
+   "price": 19.0,
+   "category": "",
+   "published": "2027-01-01T03:53:29Z",
+   "offers": [
+    {
+     "source": "Slickdeals",
+     "url": "https://slickdeals.net/f/20598834-lululemon-1l-everywhere-belt-bag-clear-black-19-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    }
+   ]
+  },
+  {
+   "title": "Volcom Men's Vmonty Stretch 22 Chino Shorts (Black) $10",
+   "url": "https://slickdeals.net/f/20613981-volcom-men-s-vmonty-stretch-22-chino-shorts-casual-everyday-wear-relaxed-fit-black-only-9-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "source": "Slickdeals",
+   "price": 10.0,
+   "category": "",
+   "published": "2027-01-01T03:51:54Z",
+   "offers": [
+    {
+     "source": "Slickdeals",
+     "url": "https://slickdeals.net/f/20613981-volcom-men-s-vmonty-stretch-22-chino-shorts-casual-everyday-wear-relaxed-fit-black-only-9-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    }
+   ]
+  },
+  {
+   "title": "26L Cotopaxi Chiquillo Daypack (Cinder) $41.60 + Free S&H on $49+",
+   "url": "https://slickdeals.net/f/20612358-cotopaxi-chiquillo-26l-daypack-cinder-41-58-free-shipping-on-49?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "source": "Slickdeals",
+   "price": 41.6,
+   "category": "",
+   "published": "2027-01-01T03:32:25Z",
+   "offers": [
+    {
+     "source": "Slickdeals",
+     "url": "https://slickdeals.net/f/20612358-cotopaxi-chiquillo-26l-daypack-cinder-41-58-free-shipping-on-49?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    }
+   ]
+  },
+  {
+   "title": "1.7-Oz Neutrogena Triple Age Repair SPF 25 Face Moisturizer $9.35 w/ S&S",
+   "url": "https://slickdeals.net/f/20611707-1-7-oz-neutrogena-triple-age-repair-spf-25-face-moisturizer-9-33-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "source": "Slickdeals",
+   "price": 9.35,
+   "category": "",
+   "published": "2027-01-01T03:05:48Z",
+   "offers": [
+    {
+     "source": "Slickdeals",
+     "url": "https://slickdeals.net/f/20611707-1-7-oz-neutrogena-triple-age-repair-spf-25-face-moisturizer-9-33-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    }
+   ]
+  },
+  {
+   "title": "Hanes Men's EcoSmart Pullover Hooded Sweatshirt (2 colors) $8",
+   "url": "https://slickdeals.net/f/20612901-8-36-hanes-men-s-ecosmart-pullover-hooded-sweatshirt-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "source": "Slickdeals",
+   "price": 8.0,
+   "category": "",
+   "published": "2027-01-01T02:46:08Z",
+   "offers": [
+    {
+     "source": "Slickdeals",
+     "url": "https://slickdeals.net/f/20612901-8-36-hanes-men-s-ecosmart-pullover-hooded-sweatshirt-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    }
+   ]
+  },
+  {
+   "title": "Select Accounts: 6-Pk 36-Oz Stubb's Original BBQ Sauce $14.35 w/ S&S",
+   "url": "https://slickdeals.net/f/20612568-select-accounts-6-pk-36-oz-stubb-s-original-bbq-sauce-14-35-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "source": "Slickdeals",
+   "price": 14.35,
+   "category": "",
+   "published": "2027-01-01T02:35:13Z",
+   "offers": [
+    {
+     "source": "Slickdeals",
+     "url": "https://slickdeals.net/f/20612568-select-accounts-6-pk-36-oz-stubb-s-original-bbq-sauce-14-35-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    }
+   ]
+  },
+  {
+   "title": "Home Decorators Collection Alessa Medallion 2-Piece Area Rug Set for $20 + pickup",
+   "url": "https://www.dealnews.com/products/Home-Decorators-Collection/Home-Decorators-Collection-Alessa-Medallion-2-Piece-Area-Rug-Set/578334.html?iref=rss",
+   "source": "DealNews",
+   "price": 20.0,
+   "category": "",
+   "published": "2027-01-01T02:30:54Z",
+   "offers": [
+    {
+     "source": "DealNews",
+     "url": "https://www.dealnews.com/products/Home-Decorators-Collection/Home-Decorators-Collection-Alessa-Medallion-2-Piece-Area-Rug-Set/578334.html?iref=rss"
+    }
+   ]
+  },
+  {
+   "title": "17L Lew's American Hero 3700 Tackle Backpack w/ Rod Holder (Green) $30 + Free S&H on $49+",
+   "url": "https://slickdeals.net/f/20601618-17l-lew-s-american-hero-3700-tackle-backpack-w-rod-holder-utility-boxes-green-29-99-free-shipping-on-49?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "source": "Slickdeals",
+   "price": 30.0,
+   "category": "",
+   "published": "2027-01-01T02:17:41Z",
+   "offers": [
+    {
+     "source": "Slickdeals",
+     "url": "https://slickdeals.net/f/20601618-17l-lew-s-american-hero-3700-tackle-backpack-w-rod-holder-utility-boxes-green-29-99-free-shipping-on-49?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    }
+   ]
+  },
+  {
+   "title": "Pudolla Men’s Fleece-Lined Joggers w/ Zipper Pockets (various colors) $13",
+   "url": "https://slickdeals.net/f/20579859-pudolla-men-s-fleece-lined-joggers-w-zipper-pockets-various-colors-13?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "source": "Slickdeals",
+   "price": 13.0,
+   "category": "",
+   "published": "2027-01-01T02:14:15Z",
+   "offers": [
+    {
+     "source": "Slickdeals",
+     "url": "https://slickdeals.net/f/20579859-pudolla-men-s-fleece-lined-joggers-w-zipper-pockets-various-colors-13?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    }
+   ]
+  },
+  {
+   "title": "Johnson Level Magnetic Dual-Screen Digital Angle Gauge for $30 + free shipping",
+   "url": "https://www.dealnews.com/products/Johnson-Level/Johnson-Level-Magnetic-Dual-Screen-Digital-Angle-Gauge/578328.html?iref=rss",
+   "source": "DealNews",
+   "price": 30.0,
+   "category": "",
+   "published": "2027-01-01T02:11:47Z",
+   "offers": [
+    {
+     "source": "DealNews",
+     "url": "https://www.dealnews.com/products/Johnson-Level/Johnson-Level-Magnetic-Dual-Screen-Digital-Angle-Gauge/578328.html?iref=rss"
+    }
+   ]
+  },
+  {
+   "title": "QINLIANF 5-Outlet 1680J Surge Protector Extender w/ 4x USB Ports (2x USB-C + 2x USB-A) $10",
+   "url": "https://slickdeals.net/f/20606061-qinlianf-5-outlet-3-sided-wall-surge-protector-w-4-usb-ports-2-usb-c-1680j-9-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "source": "Slickdeals",
+   "price": 10.0,
+   "category": "",
+   "published": "2027-01-01T02:05:45Z",
+   "offers": [
+    {
+     "source": "Slickdeals",
+     "url": "https://slickdeals.net/f/20606061-qinlianf-5-outlet-3-sided-wall-surge-protector-w-4-usb-ports-2-usb-c-1680j-9-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    }
+   ]
+  },
+  {
+   "title": "Barnes & Noble: Book Pre-Orders 25% Off + Free S&H on $60+",
+   "url": "https://slickdeals.net/f/20602629-barnes-noble-book-pre-orders-25-off-free-s-h-on-60?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "source": "Slickdeals",
+   "price": 60.0,
+   "category": "",
+   "published": "2027-01-01T02:03:04Z",
+   "offers": [
+    {
+     "source": "Slickdeals",
+     "url": "https://slickdeals.net/f/20602629-barnes-noble-book-pre-orders-25-off-free-s-h-on-60?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    }
+   ]
+  },
+  {
+   "title": "25-Pc HOTO 3.6V Cordless Electric Rechargeable Screwdriver Kit $28",
+   "url": "https://slickdeals.net/f/20601723-hoto-25-piece-cordless-electric-screwdriver-kit-with-led-light-and-magnetic-lid-27-99-ac?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+   "source": "Slickdeals",
+   "price": 28.0,
+   "category": "",
+   "published": "2027-01-01T02:00:04Z",
+   "offers": [
+    {
+     "source": "Slickdeals",
+     "url": "https://slickdeals.net/f/20601723-hoto-25-piece-cordless-electric-screwdriver-kit-with-led-light-and-magnetic-lid-27-99-ac?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+    }
+   ]
+  },
+  {
+   "title": "Project Source 12V 3-Tool Power Tool Combo Kit for $40 + free shipping",
+   "url": "https://www.dealnews.com/products/Project-Source/Project-Source-12-V-3-Tool-Power-Tool-Combo-Kit/578325.html?iref=rss",
+   "source": "DealNews",
+   "price": 40.0,
+   "category": "",
+   "published": "2027-01-01T01:58:06Z",
+   "offers": [
+    {
+     "source": "DealNews",
+     "url": "https://www.dealnews.com/products/Project-Source/Project-Source-12-V-3-Tool-Power-Tool-Combo-Kit/578325.html?iref=rss"
+    }
+   ]
+  },
+  {
+   "title": "Latitude Run Corduroy Foldable Sofa Bed w/ Toss Pillows for $370 + free shipping",
+   "url": "https://www.dealnews.com/Latitude-Run-Corduroy-Foldable-Sofa-Bed-w-Toss-Pillows-for-370-free-shipping/22554719.html?iref=rss",
+   "source": "DealNews",
+   "price": 370.0,
+   "category": "",
+   "published": "2027-01-01T01:56:06Z",
+   "offers": [
+    {
+     "source": "DealNews",
+     "url": "https://www.dealnews.com/Latitude-Run-Corduroy-Foldable-Sofa-Bed-w-Toss-Pillows-for-370-free-shipping/22554719.html?iref=rss"
+    }
+   ]
+  },
+  {
+   "title": "Karl Lagerfeld Paris Men's Cable-Knit Crewneck Sweater for $15 + free shipping",
+   "url": "https://www.dealnews.com/Karl-Lagerfeld-Paris-Mens-Cable-Knit-Crewneck-Sweater-for-15-free-shipping/22554718.html?iref=rss",
+   "source": "DealNews",
+   "price": 15.0,
+   "category": "",
+   "published": "2027-01-01T01:50:21Z",
+   "offers": [
+    {
+     "source": "DealNews",
+     "url": "https://www.dealnews.com/Karl-Lagerfeld-Paris-Mens-Cable-Knit-Crewneck-Sweater-for-15-free-shipping/22554718.html?iref=rss"
+    }
+   ]
+  },
+  {
+   "title": "Sand & Stable Lucidia Geometric Indoor/Outdoor Rug for $183 + free shipping",
+   "url": "https://www.dealnews.com/Sand-Stable-Lucidia-Geometric-Indoor-Outdoor-Rug-for-183-free-shipping/22554709.html?iref=rss",
+   "source": "DealNews",
+   "price": 183.0,
+   "category": "",
+   "published": "2027-01-01T01:45:58Z",
+   "offers": [
+    {
+     "source": "DealNews",
+     "url": "https://www.dealnews.com/Sand-Stable-Lucidia-Geometric-Indoor-Outdoor-Rug-for-183-free-shipping/22554709.html?iref=rss"
+    }
+   ]
+  },
+  {
+   "title": "Columbia Women's Voodoo Falls Turbodown II Puffer Jacket (M only) for $47 + free shipping",
+   "url": "https://www.dealnews.com/Columbia-Womens-Voodoo-Falls-Turbodown-II-Puffer-Jacket-M-only-for-47-free-shipping/22554703.html?iref=rss",
+   "source": "DealNews",
+   "price": 47.0,
+   "category": "",
+   "published": "2027-01-01T01:39:28Z",
+   "offers": [
+    {
+     "source": "DealNews",
+     "url": "https://www.dealnews.com/Columbia-Womens-Voodoo-Falls-Turbodown-II-Puffer-Jacket-M-only-for-47-free-shipping/22554703.html?iref=rss"
+    }
+   ]
+  },
+  {
+   "title": "Alfani Men's 100% Merino Wool Quarter-Zip Mock-Neck Sweater for $30 + free shipping w/ $39",
+   "url": "https://www.dealnews.com/Alfani-Mens-100-Merino-Wool-Quarter-Zip-Mock-Neck-Sweater-for-30-free-shipping-w-39/22554702.html?iref=rss",
+   "source": "DealNews",
+   "price": 30.0,
+   "category": "",
+   "published": "2027-01-01T01:34:00Z",
+   "offers": [
+    {
+     "source": "DealNews",
+     "url": "https://www.dealnews.com/Alfani-Mens-100-Merino-Wool-Quarter-Zip-Mock-Neck-Sweater-for-30-free-shipping-w-39/22554702.html?iref=rss"
+    }
+   ]
+  },
+  {
+   "title": "Fleximounts 228-qt. Stackable Plastic Storage Bins w/ Lids for $90 + free shipping",
+   "url": "https://www.dealnews.com/Fleximounts-228-qt-Stackable-Plastic-Storage-Bins-w-Lids-for-90-free-shipping/22554684.html?iref=rss",
+   "source": "DealNews",
+   "price": 90.0,
+   "category": "",
+   "published": "2027-01-01T01:27:31Z",
+   "offers": [
+    {
+     "source": "DealNews",
+     "url": "https://www.dealnews.com/Fleximounts-228-qt-Stackable-Plastic-Storage-Bins-w-Lids-for-90-free-shipping/22554684.html?iref=rss"
+    }
+   ]
+  },
+  {
+   "title": "Alfani Men's 100% Merino Wool Johnny Collar Sweater for $30 + free shipping w/ $39",
+   "url": "https://www.dealnews.com/Alfani-Mens-100-Merino-Wool-Johnny-Collar-Sweater-for-30-free-shipping-w-39/22554683.html?iref=rss",
+   "source": "DealNews",
+   "price": 30.0,
+   "category": "",
+   "published": "2027-01-01T01:26:44Z",
+   "offers": [
+    {
+     "source": "DealNews",
+     "url": "https://www.dealnews.com/Alfani-Mens-100-Merino-Wool-Johnny-Collar-Sweater-for-30-free-shipping-w-39/22554683.html?iref=rss"
+    }
+   ]
+  },
+  {
+   "title": "Calvin Klein Women's Waffle Hoodie & Jogger Set for $22 + free shipping",
+   "url": "https://www.dealnews.com/Calvin-Klein-Womens-Waffle-Hoodie-Jogger-Set-for-22-free-shipping/22554682.html?iref=rss",
+   "source": "DealNews",
+   "price": 22.0,
+   "category": "",
+   "published": "2027-01-01T01:23:00Z",
+   "offers": [
+    {
+     "source": "DealNews",
+     "url": "https://www.dealnews.com/Calvin-Klein-Womens-Waffle-Hoodie-Jogger-Set-for-22-free-shipping/22554682.html?iref=rss"
     }
    ]
   },
@@ -30,118 +520,6 @@
     {
      "source": "DealNews",
      "url": "https://www.dealnews.com/Fleximounts-GL1-4-x4-Foot-Overhead-Garage-Lifting-Storage-Rack-for-190-free-shipping/22554681.html?iref=rss"
-    }
-   ]
-  },
-  {
-   "title": "167-Pc LEGO 2026 U.S. Soccer National Team Jersey $12.50 + Free S&H on $35+",
-   "url": "https://slickdeals.net/f/20608080-167-piece-lego-2026-u-s-soccer-national-team-jersey-set-12-49-free-shipping-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "source": "Slickdeals",
-   "price": 12.5,
-   "category": "",
-   "published": "2027-01-01T01:20:14Z",
-   "offers": [
-    {
-     "source": "Slickdeals",
-     "url": "https://slickdeals.net/f/20608080-167-piece-lego-2026-u-s-soccer-national-team-jersey-set-12-49-free-shipping-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    }
-   ]
-  },
-  {
-   "title": "Select Locations: Razer DeathAdder Essential 6400 DPI Wired Gaming Mouse (White) $13.80",
-   "url": "https://slickdeals.net/f/20611626-razer-deathadder-essential-wired-optical-gaming-mouse-mercury-white-13-79-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "source": "Slickdeals",
-   "price": 13.8,
-   "category": "",
-   "published": "2027-01-01T01:19:48Z",
-   "offers": [
-    {
-     "source": "Slickdeals",
-     "url": "https://slickdeals.net/f/20611626-razer-deathadder-essential-wired-optical-gaming-mouse-mercury-white-13-79-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    }
-   ]
-  },
-  {
-   "title": "Amazon Essentials Men's Stretch Canvas Double Knee Utility Pant (Various) $8 + Free S&H w/ Prime",
-   "url": "https://slickdeals.net/f/20608767-amazon-essentials-men-s-stretch-canvas-double-knee-utility-pant-various-sizes-colors-7-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "source": "Slickdeals",
-   "price": 8.0,
-   "category": "",
-   "published": "2027-01-01T01:18:29Z",
-   "offers": [
-    {
-     "source": "Slickdeals",
-     "url": "https://slickdeals.net/f/20608767-amazon-essentials-men-s-stretch-canvas-double-knee-utility-pant-various-sizes-colors-7-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    }
-   ]
-  },
-  {
-   "title": "12-Oz Amazon Grocery Milk Chocolate Chips $2.50",
-   "url": "https://slickdeals.net/f/20610465-12-oz-amazon-grocery-milk-chocolate-chips-2-50-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "source": "Slickdeals",
-   "price": 2.5,
-   "category": "",
-   "published": "2027-01-01T01:12:39Z",
-   "offers": [
-    {
-     "source": "Slickdeals",
-     "url": "https://slickdeals.net/f/20610465-12-oz-amazon-grocery-milk-chocolate-chips-2-50-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    }
-   ]
-  },
-  {
-   "title": "17 x 29\" tchdio Dirt Trapper Outdoor Doormat (Black) $10",
-   "url": "https://slickdeals.net/f/20613033-17-x29-tchdio-dirt-trapper-outdoor-doormat-black-9-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "source": "Slickdeals",
-   "price": 10.0,
-   "category": "",
-   "published": "2027-01-01T01:12:05Z",
-   "offers": [
-    {
-     "source": "Slickdeals",
-     "url": "https://slickdeals.net/f/20613033-17-x29-tchdio-dirt-trapper-outdoor-doormat-black-9-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    }
-   ]
-  },
-  {
-   "title": "Amazon Essentials Men's Slim-Fit Short-Sleeve 2-Pocket Utility Shirt $7 + Free S&H w/ Prime",
-   "url": "https://slickdeals.net/f/20608776-amazon-essentials-men-s-slim-fit-short-sleeve-two-pocket-utility-shirt-various-sizes-colors-6-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "source": "Slickdeals",
-   "price": 7.0,
-   "category": "",
-   "published": "2027-01-01T01:08:45Z",
-   "offers": [
-    {
-     "source": "Slickdeals",
-     "url": "https://slickdeals.net/f/20608776-amazon-essentials-men-s-slim-fit-short-sleeve-two-pocket-utility-shirt-various-sizes-colors-6-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    }
-   ]
-  },
-  {
-   "title": "Sam's Club Members: 40-Gal Member's Mark Heavy Duty Storage Tote (Black/Yellow) $15 + Free Pickup",
-   "url": "https://slickdeals.net/f/20611959-14-98-sams-club-member-s-mark-40-gallon-heavy-duty-black-and-yellow-storage-tote-22-0-d-x-38-2-w-x-16-4-h-1-pack?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "source": "Slickdeals",
-   "price": 15.0,
-   "category": "",
-   "published": "2027-01-01T01:07:22Z",
-   "offers": [
-    {
-     "source": "Slickdeals",
-     "url": "https://slickdeals.net/f/20611959-14-98-sams-club-member-s-mark-40-gallon-heavy-duty-black-and-yellow-storage-tote-22-0-d-x-38-2-w-x-16-4-h-1-pack?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    }
-   ]
-  },
-  {
-   "title": "5-Pk Athletic Works Boy's Performance Shorts (Assorted Colors) from $6.55",
-   "url": "https://slickdeals.net/f/20609259-athletic-works-boy-s-performance-shorts-5-pack-various-from-6-56?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "source": "Slickdeals",
-   "price": 6.55,
-   "category": "",
-   "published": "2027-01-01T01:07:01Z",
-   "offers": [
-    {
-     "source": "Slickdeals",
-     "url": "https://slickdeals.net/f/20609259-athletic-works-boy-s-performance-shorts-5-pack-various-from-6-56?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     }
    ]
   },
@@ -174,20 +552,6 @@
    ]
   },
   {
-   "title": "Levi's Men's Potrero Denim Hoodie (2 Colors) from $31.60 + Free S&H on $75+",
-   "url": "https://slickdeals.net/f/20609643-levi-s-men-s-potrero-denim-hoodie-31-6?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "source": "Slickdeals",
-   "price": 31.6,
-   "category": "",
-   "published": "2027-01-01T00:50:35Z",
-   "offers": [
-    {
-     "source": "Slickdeals",
-     "url": "https://slickdeals.net/f/20609643-levi-s-men-s-potrero-denim-hoodie-31-6?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    }
-   ]
-  },
-  {
    "title": "POROMETISTO SL01 Decibel Meter for $36 + free shipping",
    "url": "https://www.dealnews.com/POROMETISTO-SL01-Decibel-Meter-for-36-free-shipping/22554654.html?iref=rss",
    "source": "DealNews",
@@ -216,20 +580,6 @@
    ]
   },
   {
-   "title": "14\" ASUS Chromebook Plus CX14 Laptop: FHD, Core 3 N355, 8GB RAM, 128GB eMMC $289 + Free S&H",
-   "url": "https://slickdeals.net/f/20612301-asus-chromebook-plus-cx14-14-fhd-laptop-w-intel-core-3-n355-8gb-ram-128gb-emmc-hunter-green-289-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "source": "Slickdeals",
-   "price": 289.0,
-   "category": "",
-   "published": "2027-01-01T00:45:37Z",
-   "offers": [
-    {
-     "source": "Slickdeals",
-     "url": "https://slickdeals.net/f/20612301-asus-chromebook-plus-cx14-14-fhd-laptop-w-intel-core-3-n355-8gb-ram-128gb-emmc-hunter-green-289-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    }
-   ]
-  },
-  {
    "title": "Lacoste Men's or Women's Sunglasses for $50 + free shipping",
    "url": "https://www.dealnews.com/products/Lacoste/Lacoste-Mens-or-Womens-Sunglasses/578310.html?iref=rss",
    "source": "DealNews",
@@ -240,20 +590,6 @@
     {
      "source": "DealNews",
      "url": "https://www.dealnews.com/products/Lacoste/Lacoste-Mens-or-Womens-Sunglasses/578310.html?iref=rss"
-    }
-   ]
-  },
-  {
-   "title": "lululemon Men's or Women's Restfeel Slide Sandals (Various) $29 & More + Free S&H",
-   "url": "https://slickdeals.net/f/20607849-lululemon-men-s-or-women-s-restfeel-slide-sandals-various-29-more-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "source": "Slickdeals",
-   "price": 29.0,
-   "category": "",
-   "published": "2027-01-01T00:31:39Z",
-   "offers": [
-    {
-     "source": "Slickdeals",
-     "url": "https://slickdeals.net/f/20607849-lululemon-men-s-or-women-s-restfeel-slide-sandals-various-29-more-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     }
    ]
   },
@@ -296,20 +632,6 @@
     {
      "source": "DealNews",
      "url": "https://www.dealnews.com/Fredericks-of-Hollywood-End-of-Year-Blowout-Up-to-80-off-free-shipping-w-75/22554621.html?iref=rss"
-    }
-   ]
-  },
-  {
-   "title": "3.45-Oz L'Oreal Paris Hyaluron Pure Oil Erasing Serum w/ Salicylic Acid 2 for Free + Free Pickup on $10+",
-   "url": "https://slickdeals.net/f/20610492-3-45-oz-l-oreal-paris-hyaluron-pure-oil-erasing-serum-w-salicylic-acid-2-for-free-free-pickup-on-10?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "source": "Slickdeals",
-   "price": 10.0,
-   "category": "",
-   "published": "2027-01-01T00:17:56Z",
-   "offers": [
-    {
-     "source": "Slickdeals",
-     "url": "https://slickdeals.net/f/20610492-3-45-oz-l-oreal-paris-hyaluron-pure-oil-erasing-serum-w-salicylic-acid-2-for-free-free-pickup-on-10?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     }
    ]
   },
@@ -370,20 +692,6 @@
    ]
   },
   {
-   "title": "Select Stores: 28\" 2-Burner Blackstone Outdoor Griddle w/ Hard Cover $178 + Free S&H",
-   "url": "https://slickdeals.net/f/20613048-regional-blackstone-28-2-burner-propane-omnivore-griddle-w-hard-cover-178-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "source": "Slickdeals",
-   "price": 178.0,
-   "category": "",
-   "published": "2026-12-31T23:59:15Z",
-   "offers": [
-    {
-     "source": "Slickdeals",
-     "url": "https://slickdeals.net/f/20613048-regional-blackstone-28-2-burner-propane-omnivore-griddle-w-hard-cover-178-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    }
-   ]
-  },
-  {
    "title": "WorkPro 28\" 2-Shelf Rolling Garage Storage Cabinet for $78 + free shipping",
    "url": "https://www.dealnews.com/products/Work-Pro/Work-Pro-28-2-Shelf-Rolling-Garage-Storage-Cabinet/533084.html?iref=rss",
    "source": "DealNews",
@@ -394,20 +702,6 @@
     {
      "source": "DealNews",
      "url": "https://www.dealnews.com/products/Work-Pro/Work-Pro-28-2-Shelf-Rolling-Garage-Storage-Cabinet/533084.html?iref=rss"
-    }
-   ]
-  },
-  {
-   "title": "Mario Kart 8 w/ Red & Blue Steering Wheels Bundle (Nintendo Switch) $49 + Free S&H",
-   "url": "https://slickdeals.net/f/20610894-mario-kart-8-with-red-and-blue-steering-wheels-bundle-nintendo-switch-48-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "source": "Slickdeals",
-   "price": 49.0,
-   "category": "",
-   "published": "2026-12-31T23:55:22Z",
-   "offers": [
-    {
-     "source": "Slickdeals",
-     "url": "https://slickdeals.net/f/20610894-mario-kart-8-with-red-and-blue-steering-wheels-bundle-nintendo-switch-48-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     }
    ]
   },
@@ -436,20 +730,6 @@
     {
      "source": "DealNews",
      "url": "https://www.dealnews.com/products/Deco-Gear/Deco-Gear-49-5120-x1440-Curved-Ultrawide-HDR-Monitor/578289.html?iref=rss"
-    }
-   ]
-  },
-  {
-   "title": "Round Trip 1-Stop Fares: Burbank CA (BUR) to/from Oahu Hawaii (HNL) $264 (Travel January - March 2027)",
-   "url": "https://slickdeals.net/f/20609151-round-trip-burbank-ca-oahu-hawaii-or-vice-versa-264-airfares-on-american-or-united-airlines-be-travel-january-march-2027?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "source": "Slickdeals",
-   "price": 264.0,
-   "category": "",
-   "published": "2026-12-31T23:44:41Z",
-   "offers": [
-    {
-     "source": "Slickdeals",
-     "url": "https://slickdeals.net/f/20609151-round-trip-burbank-ca-oahu-hawaii-or-vice-versa-264-airfares-on-american-or-united-airlines-be-travel-january-march-2027?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     }
    ]
   },
@@ -510,20 +790,6 @@
    ]
   },
   {
-   "title": "Open Box: Razer BlackShark V3 X HyperSpeed Wireless Gaming Headset for PC $54.40 + Free S&H",
-   "url": "https://slickdeals.net/f/20613546-open-box-razer-blackshark-v3-x-hyperspeed-wireless-gaming-headset-54-39-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "source": "Slickdeals",
-   "price": 54.4,
-   "category": "",
-   "published": "2026-12-31T23:22:00Z",
-   "offers": [
-    {
-     "source": "Slickdeals",
-     "url": "https://slickdeals.net/f/20613546-open-box-razer-blackshark-v3-x-hyperspeed-wireless-gaming-headset-54-39-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    }
-   ]
-  },
-  {
    "title": "Open-Box Onn 55S4V1 55\" 4K LCD Smart TV for $113 + free shipping",
    "url": "https://www.dealnews.com/products/Onn/Onn-55-S4-V1-55-4-K-LCD-Smart-TV/542409.html?iref=rss",
    "source": "DealNews",
@@ -534,20 +800,6 @@
     {
      "source": "DealNews",
      "url": "https://www.dealnews.com/products/Onn/Onn-55-S4-V1-55-4-K-LCD-Smart-TV/542409.html?iref=rss"
-    }
-   ]
-  },
-  {
-   "title": "Uineer Programmable Bluetooth 5.0/2.4G /Wired 12,800 DPI Wireless Mouse $11",
-   "url": "https://slickdeals.net/f/20612325-wireless-mouse-bluetooth-5-0-2-4g-wired-12-800-dpi-programmable-10-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "source": "Slickdeals",
-   "price": 11.0,
-   "category": "",
-   "published": "2026-12-31T23:19:32Z",
-   "offers": [
-    {
-     "source": "Slickdeals",
-     "url": "https://slickdeals.net/f/20612325-wireless-mouse-bluetooth-5-0-2-4g-wired-12-800-dpi-programmable-10-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     }
    ]
   },
@@ -576,34 +828,6 @@
     {
      "source": "DealNews",
      "url": "https://www.dealnews.com/Hyper-Tough-2-Step-Foldable-Steel-Step-Stool-for-19-free-shipping-w-35/22554535.html?iref=rss"
-    }
-   ]
-  },
-  {
-   "title": "Creality SPARKX i7 Multi-Color 3D Printer Color Combo $299 + Free S&H",
-   "url": "https://slickdeals.net/f/20604531-creality-sparkx-i7-multi-color-fff-3d-printer-combo-299-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "source": "Slickdeals",
-   "price": 299.0,
-   "category": "",
-   "published": "2026-12-31T23:09:54Z",
-   "offers": [
-    {
-     "source": "Slickdeals",
-     "url": "https://slickdeals.net/f/20604531-creality-sparkx-i7-multi-color-fff-3d-printer-combo-299-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    }
-   ]
-  },
-  {
-   "title": "Bambu Lab P2S AMS Combo 3D Printer $650 + Free S&H",
-   "url": "https://slickdeals.net/f/20612556-bambu-lab-p2s-ams-combo-3d-printer-gray-650?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "source": "Slickdeals",
-   "price": 650.0,
-   "category": "",
-   "published": "2026-12-31T23:09:53Z",
-   "offers": [
-    {
-     "source": "Slickdeals",
-     "url": "https://slickdeals.net/f/20612556-bambu-lab-p2s-ams-combo-3d-printer-gray-650?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     }
    ]
   },
@@ -650,20 +874,6 @@
    ]
   },
   {
-   "title": "3-Tool Project Source 12V Power Tool Kit w/ 1x 2Ah Battery & Charger $40 + Free S&H",
-   "url": "https://slickdeals.net/f/20611869-39-98-lowe-s-project-source-12-volt-3-tool-power-tool-combo-kit-1-battery-s-included-charger-included?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "source": "Slickdeals",
-   "price": 40.0,
-   "category": "",
-   "published": "2026-12-31T22:52:13Z",
-   "offers": [
-    {
-     "source": "Slickdeals",
-     "url": "https://slickdeals.net/f/20611869-39-98-lowe-s-project-source-12-volt-3-tool-power-tool-combo-kit-1-battery-s-included-charger-included?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    }
-   ]
-  },
-  {
    "title": "Outback Steakhouse $50 Gift Card 2-Pack for $80 + email delivery",
    "url": "https://www.dealnews.com/Outback-Steakhouse-50-Gift-Card-2-Pack-for-80-email-delivery/22554518.html?iref=rss",
    "source": "DealNews",
@@ -674,20 +884,6 @@
     {
      "source": "DealNews",
      "url": "https://www.dealnews.com/Outback-Steakhouse-50-Gift-Card-2-Pack-for-80-email-delivery/22554518.html?iref=rss"
-    }
-   ]
-  },
-  {
-   "title": "12-pk 12-oz Liquid Death Iced Tea (Rest In Peach or O.G. Variety Pack) $8.90 w/ S&S",
-   "url": "https://slickdeals.net/f/20606391-12-pack-12-oz-liquid-death-iced-tea-rest-in-peach-or-o-g-variety-pack-8-91-0-74-each-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "source": "Slickdeals",
-   "price": 8.9,
-   "category": "",
-   "published": "2026-12-31T22:48:38Z",
-   "offers": [
-    {
-     "source": "Slickdeals",
-     "url": "https://slickdeals.net/f/20606391-12-pack-12-oz-liquid-death-iced-tea-rest-in-peach-or-o-g-variety-pack-8-91-0-74-each-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     }
    ]
   },
@@ -720,20 +916,6 @@
    ]
   },
   {
-   "title": "Nike Men's Soccer Short-Sleeve Supporter's Top (FFF) $16.90 + Free S&H on Orders $49+",
-   "url": "https://slickdeals.net/f/20613393-nike-adult-france-blue-sublimated-home-t-shirt-16-88-free-shipping-on-49?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "source": "Slickdeals",
-   "price": 16.9,
-   "category": "",
-   "published": "2026-12-31T22:42:14Z",
-   "offers": [
-    {
-     "source": "Slickdeals",
-     "url": "https://slickdeals.net/f/20613393-nike-adult-france-blue-sublimated-home-t-shirt-16-88-free-shipping-on-49?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    }
-   ]
-  },
-  {
    "title": "Activewear Deals at Target: Up to 30% off + free shipping w/ $35",
    "url": "https://www.dealnews.com/Activewear-Deals-at-Target-Up-to-30-off-free-shipping-w-35/22554499.html?iref=rss",
    "source": "DealNews",
@@ -744,34 +926,6 @@
     {
      "source": "DealNews",
      "url": "https://www.dealnews.com/Activewear-Deals-at-Target-Up-to-30-off-free-shipping-w-35/22554499.html?iref=rss"
-    }
-   ]
-  },
-  {
-   "title": "30\" 19.3 Cu. Ft. Whirlpool Garage-Ready Top-Freezer Refrigerator (Black) $396 & More + Free Pickup",
-   "url": "https://slickdeals.net/f/20612040-whirlpool-19-3-cu-ft-standard-depth-30-in-wide-top-freezer-refrigerator-garage-ready-black-for-396?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "source": "Slickdeals",
-   "price": 396.0,
-   "category": "",
-   "published": "2026-12-31T22:37:20Z",
-   "offers": [
-    {
-     "source": "Slickdeals",
-     "url": "https://slickdeals.net/f/20612040-whirlpool-19-3-cu-ft-standard-depth-30-in-wide-top-freezer-refrigerator-garage-ready-black-for-396?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-    }
-   ]
-  },
-  {
-   "title": "30-ct 125mg Amazon Basics Extra Strength Simethicone Gas Relief Softgels $2.15",
-   "url": "https://slickdeals.net/f/20603232-30-count-amazon-basic-gas-relief-softgels-2-15-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-   "source": "Slickdeals",
-   "price": 2.15,
-   "category": "",
-   "published": "2026-12-31T22:34:23Z",
-   "offers": [
-    {
-     "source": "Slickdeals",
-     "url": "https://slickdeals.net/f/20603232-30-count-amazon-basic-gas-relief-softgels-2-15-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
     }
    ]
   },
@@ -804,160 +958,6 @@
    ]
   },
   {
-   "title": "Cloud Insoles for Men and Women for $4.80 + free shipping w/ Prime",
-   "url": "https://www.dealnews.com/Cloud-Insoles-for-Men-and-Women-for-4-80-free-shipping-w-Prime/22545542.html?iref=rss",
-   "source": "DealNews",
-   "price": 4.8,
-   "category": "",
-   "published": "2026-12-31T22:24:55Z",
-   "offers": [
-    {
-     "source": "DealNews",
-     "url": "https://www.dealnews.com/Cloud-Insoles-for-Men-and-Women-for-4-80-free-shipping-w-Prime/22545542.html?iref=rss"
-    }
-   ]
-  },
-  {
-   "title": "Target Fitness Supplements Sale: Buy 1, Get 1 30% Off + free shipping w/ $35",
-   "url": "https://www.dealnews.com/Target-Fitness-Supplements-Sale-Buy-1-Get-1-30-Off-free-shipping-w-35/22554482.html?iref=rss",
-   "source": "DealNews",
-   "price": 35.0,
-   "category": "",
-   "published": "2026-12-31T22:22:18Z",
-   "offers": [
-    {
-     "source": "DealNews",
-     "url": "https://www.dealnews.com/Target-Fitness-Supplements-Sale-Buy-1-Get-1-30-Off-free-shipping-w-35/22554482.html?iref=rss"
-    }
-   ]
-  },
-  {
-   "title": "SenseRobot AI Chess Robot for $629 + free shipping",
-   "url": "https://www.dealnews.com/Sense-Robot-AI-Chess-Robot-for-629-free-shipping/22437811.html?iref=rss",
-   "source": "DealNews",
-   "price": 629.0,
-   "category": "",
-   "published": "2026-12-31T22:19:55Z",
-   "offers": [
-    {
-     "source": "DealNews",
-     "url": "https://www.dealnews.com/Sense-Robot-AI-Chess-Robot-for-629-free-shipping/22437811.html?iref=rss"
-    }
-   ]
-  },
-  {
-   "title": "Lucky Brand Men's 410 Athletic Fit Straight Leg Jeans for $23 + free shipping",
-   "url": "https://www.dealnews.com/Lucky-Brand-Mens-410-Athletic-Fit-Straight-Leg-Jeans-for-23-free-shipping/22554465.html?iref=rss",
-   "source": "DealNews",
-   "price": 23.0,
-   "category": "",
-   "published": "2026-12-31T22:11:54Z",
-   "offers": [
-    {
-     "source": "DealNews",
-     "url": "https://www.dealnews.com/Lucky-Brand-Mens-410-Athletic-Fit-Straight-Leg-Jeans-for-23-free-shipping/22554465.html?iref=rss"
-    }
-   ]
-  },
-  {
-   "title": "Godinger Hershey's Kisses Crystal Box for $13 + free shipping w/ $99",
-   "url": "https://www.dealnews.com/Godinger-Hersheys-Kisses-Crystal-Box-for-13-free-shipping-w-99/22554464.html?iref=rss",
-   "source": "DealNews",
-   "price": 13.0,
-   "category": "",
-   "published": "2026-12-31T22:06:01Z",
-   "offers": [
-    {
-     "source": "DealNews",
-     "url": "https://www.dealnews.com/Godinger-Hersheys-Kisses-Crystal-Box-for-13-free-shipping-w-99/22554464.html?iref=rss"
-    }
-   ]
-  },
-  {
-   "title": "Belk Clothing, Shoes, Jewelry, & Home Deals: Up to 58% off + free shipping w/ $99",
-   "url": "https://www.dealnews.com/Belk-Clothing-Shoes-Jewelry-Home-Deals-Up-to-58-off-free-shipping-w-99/22554463.html?iref=rss",
-   "source": "DealNews",
-   "price": 99.0,
-   "category": "",
-   "published": "2026-12-31T22:03:22Z",
-   "offers": [
-    {
-     "source": "DealNews",
-     "url": "https://www.dealnews.com/Belk-Clothing-Shoes-Jewelry-Home-Deals-Up-to-58-off-free-shipping-w-99/22554463.html?iref=rss"
-    }
-   ]
-  },
-  {
-   "title": "Drop The Lord of the Rings Elven TKL Mechanical Keyboard for $36 + free shipping",
-   "url": "https://www.dealnews.com/Drop-The-Lord-of-the-Rings-Elven-TKL-Mechanical-Keyboard-for-36-free-shipping/22554450.html?iref=rss",
-   "source": "DealNews",
-   "price": 36.0,
-   "category": "",
-   "published": "2026-12-31T22:00:15Z",
-   "offers": [
-    {
-     "source": "DealNews",
-     "url": "https://www.dealnews.com/Drop-The-Lord-of-the-Rings-Elven-TKL-Mechanical-Keyboard-for-36-free-shipping/22554450.html?iref=rss"
-    }
-   ]
-  },
-  {
-   "title": "Bedsure Solid Flannel Plush Heated Blanket for From $60 + free shipping w/ $99",
-   "url": "https://www.dealnews.com/Bedsure-Solid-Flannel-Plush-Heated-Blanket-for-From-60-free-shipping-w-99/22554449.html?iref=rss",
-   "source": "DealNews",
-   "price": 60.0,
-   "category": "",
-   "published": "2026-12-31T21:59:53Z",
-   "offers": [
-    {
-     "source": "DealNews",
-     "url": "https://www.dealnews.com/Bedsure-Solid-Flannel-Plush-Heated-Blanket-for-From-60-free-shipping-w-99/22554449.html?iref=rss"
-    }
-   ]
-  },
-  {
-   "title": "Rain Shower Head w/ Handheld Showerhead for $50 + free shipping",
-   "url": "https://www.dealnews.com/Rain-Shower-Head-w-Handheld-Showerhead-for-50-free-shipping/22554448.html?iref=rss",
-   "source": "DealNews",
-   "price": 50.0,
-   "category": "",
-   "published": "2026-12-31T21:59:07Z",
-   "offers": [
-    {
-     "source": "DealNews",
-     "url": "https://www.dealnews.com/Rain-Shower-Head-w-Handheld-Showerhead-for-50-free-shipping/22554448.html?iref=rss"
-    }
-   ]
-  },
-  {
-   "title": "Lenovo Yoga 7 Ryzen AI 5 330 14\" 2-in-1 Laptop for $550 + free shipping",
-   "url": "https://www.dealnews.com/products/Lenovo/Lenovo-Yoga-7-Ryzen-AI-5-330-14-2-in-1-Laptop/578255.html?iref=rss",
-   "source": "DealNews",
-   "price": 550.0,
-   "category": "",
-   "published": "2026-12-31T21:54:48Z",
-   "offers": [
-    {
-     "source": "DealNews",
-     "url": "https://www.dealnews.com/products/Lenovo/Lenovo-Yoga-7-Ryzen-AI-5-330-14-2-in-1-Laptop/578255.html?iref=rss"
-    }
-   ]
-  },
-  {
-   "title": "Modern. Southern. Home. Underwater Plush Throw Blanket for $8 + free shipping w/ $99",
-   "url": "https://www.dealnews.com/Modern-Southern-Home-Underwater-Plush-Throw-Blanket-for-8-free-shipping-w-99/22554446.html?iref=rss",
-   "source": "DealNews",
-   "price": 8.0,
-   "category": "",
-   "published": "2026-12-31T21:52:57Z",
-   "offers": [
-    {
-     "source": "DealNews",
-     "url": "https://www.dealnews.com/Modern-Southern-Home-Underwater-Plush-Throw-Blanket-for-8-free-shipping-w-99/22554446.html?iref=rss"
-    }
-   ]
-  },
-  {
    "title": "Capital One Venture X Business: Earn up to 300,000 bonus miles",
    "url": "https://www.dealnews.com/Capital-One-Venture-X-Business-Earn-up-to-300-000-bonus-miles/22065396.html?iref=rss",
    "source": "DealNews",
@@ -972,20 +972,6 @@
    ]
   },
   {
-   "title": "HSBC Premier: Ending Soon: Earn up to $3,000 + free shipping",
-   "url": "https://www.dealnews.com/HSBC-Premier-Ending-Soon-Earn-up-to-3-000-free-shipping/22553794.html?iref=rss",
-   "source": "DealNews",
-   "price": 3000.0,
-   "category": "",
-   "published": "2026-12-31T13:31:57Z",
-   "offers": [
-    {
-     "source": "DealNews",
-     "url": "https://www.dealnews.com/HSBC-Premier-Ending-Soon-Earn-up-to-3-000-free-shipping/22553794.html?iref=rss"
-    }
-   ]
-  },
-  {
    "title": "Prime Video Digital Week Deals for From $1.99/mo. for 2 months",
    "url": "https://www.dealnews.com/Prime-Video-Digital-Week-Deals-for-From-1-99-mo-for-2-months/22553722.html?iref=rss",
    "source": "DealNews",
@@ -996,20 +982,10 @@
     {
      "source": "DealNews",
      "url": "https://www.dealnews.com/Prime-Video-Digital-Week-Deals-for-From-1-99-mo-for-2-months/22553722.html?iref=rss"
-    }
-   ]
-  },
-  {
-   "title": "Garmin Edge 540 GPS Cycling Computer for $265 + free shipping",
-   "url": "https://www.dealnews.com/Garmin-Edge-540-GPS-Cycling-Computer-for-265-free-shipping/22553710.html?iref=rss",
-   "source": "DealNews",
-   "price": 265.0,
-   "category": "",
-   "published": "2026-12-31T12:15:51Z",
-   "offers": [
+    },
     {
      "source": "DealNews",
-     "url": "https://www.dealnews.com/Garmin-Edge-540-GPS-Cycling-Computer-for-265-free-shipping/22553710.html?iref=rss"
+     "url": "https://www.dealnews.com/Prime-Video-Digital-Deals-for-From-1-99-mo-for-2-Months/22545441.html?iref=rss"
     }
    ]
   },
@@ -1028,30 +1004,44 @@
    ]
   },
   {
-   "title": "Metro by T-Mobile Free 5G Phones for All: Free w/ new line + free shipping",
-   "url": "https://www.dealnews.com/Metro-by-T-Mobile-Free-5-G-Phones-for-All-Free-w-new-line-free-shipping/22551664.html?iref=rss",
+   "title": "Lowe's Back Aisle Closeout Event: Up to 75% off + free shipping w/ $25",
+   "url": "https://www.dealnews.com/Lowes-Back-Aisle-Closeout-Event-Up-to-75-off-free-shipping-w-25/22550914.html?iref=rss",
    "source": "DealNews",
-   "price": null,
+   "price": 25.0,
    "category": "",
-   "published": "2026-12-31T05:01:00Z",
+   "published": "2026-12-30T11:50:12Z",
    "offers": [
     {
      "source": "DealNews",
-     "url": "https://www.dealnews.com/Metro-by-T-Mobile-Free-5-G-Phones-for-All-Free-w-new-line-free-shipping/22551664.html?iref=rss"
+     "url": "https://www.dealnews.com/Lowes-Back-Aisle-Closeout-Event-Up-to-75-off-free-shipping-w-25/22550914.html?iref=rss"
     }
    ]
   },
   {
-   "title": "AliExpress SuperDeals: Up to 80% off + extra $2 to $58 off + free shipping on many orders",
-   "url": "https://www.dealnews.com/Ali-Express-Super-Deals-Up-to-80-off-extra-2-to-58-off-free-shipping-on-many-orders/22545337.html?iref=rss",
+   "title": "lululemon Winter Sale 2026: Up to 70% off + free shipping",
+   "url": "https://www.dealnews.com/lululemon-Winter-Sale-2026-Up-to-70-off-free-shipping/22550898.html?iref=rss",
    "source": "DealNews",
-   "price": 2.0,
+   "price": null,
    "category": "",
-   "published": "2026-12-28T13:58:13Z",
+   "published": "2026-12-30T11:37:56Z",
    "offers": [
     {
      "source": "DealNews",
-     "url": "https://www.dealnews.com/Ali-Express-Super-Deals-Up-to-80-off-extra-2-to-58-off-free-shipping-on-many-orders/22545337.html?iref=rss"
+     "url": "https://www.dealnews.com/lululemon-Winter-Sale-2026-Up-to-70-off-free-shipping/22550898.html?iref=rss"
+    }
+   ]
+  },
+  {
+   "title": "Lensmart After Christmas Men's Prescription Glasses Sale for From $6.95 + free shipping w/ $69",
+   "url": "https://www.dealnews.com/Lensmart-After-Christmas-Mens-Prescription-Glasses-Sale-for-From-6-95-free-shipping-w-69/22548570.html?iref=rss",
+   "source": "DealNews",
+   "price": 6.95,
+   "category": "",
+   "published": "2026-12-29T15:16:56Z",
+   "offers": [
+    {
+     "source": "DealNews",
+     "url": "https://www.dealnews.com/Lensmart-After-Christmas-Mens-Prescription-Glasses-Sale-for-From-6-95-free-shipping-w-69/22548570.html?iref=rss"
     }
    ]
   }
